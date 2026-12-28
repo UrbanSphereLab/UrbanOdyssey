@@ -1,23 +1,21 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="UrbanOdyssey: a project of UrbanSphere">
+  <img src="assets/banner.webp" width="100%" alt="UrbanOdyssey">
 </p>
 
-**UrbanOdyssey** is a project of [UrbanSphere](https://github.com/UrbanSphereLab). This repository is its home.
+<p align="center">
+  <a href="https://github.com/UrbanSphereLab"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-projects.png" height="40" alt="All projects"></a>
+  <a href="docs/README_zh.md"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/b-lang.png" height="40" alt="简体中文"></a>
+</p>
 
-UrbanOdyssey 是 UrbanSphere 的项目之一，相关内容将统一放在这个仓库。
+**UrbanOdyssey** is a research project of UrbanSphere. We will share more here soon.
 
-## What belongs here
+<p align="center"><sub>Pictures based on open map data © OpenStreetMap contributors and public bodies, see <a href="https://github.com/UrbanSphereLab/Code2City/blob/main/docs/CREDITS.md">sources and licences</a>.</sub></p>
 
-- [ ] Introduction: what it is, in a few sentences and one picture
-- [ ] Project page
-- [ ] Code
-- [ ] Data
-- [ ] Documentation
-- [ ] How to take part
-- [ ] Sources and licence
-
-The [project template](https://github.com/UrbanSphereLab/.github/blob/main/templates/PROJECT_README.md) shows the order of the page, the [brand guide](https://github.com/UrbanSphereLab/.github/blob/main/brand/README.md) how it should look.
-
+<!-- family -->
 ---
 
-<p align="center">A project of <a href="https://github.com/UrbanSphereLab">UrbanSphere</a></p>
+<p align="center">
+  <a href="https://github.com/UrbanSphereLab"><img src="https://raw.githubusercontent.com/UrbanSphereLab/.github/main/brand/mark-small.svg" height="34" alt="UrbanSphere"></a><br>
+  <b><a href="https://github.com/UrbanSphereLab">UrbanSphere</a></b><br>
+  <sub><a href="https://github.com/UrbanSphereLab/Code2City">Code2City</a> · <a href="https://github.com/UrbanGround/UrbanGround">UrbanGround</a> · <a href="https://github.com/UrbanSphereLab/UrbanDev">UrbanDev</a> · <a href="https://github.com/UrbanSphereLab/UrbanOdyssey">UrbanOdyssey</a> · <a href="https://github.com/UrbanSphereLab/UrbanBlender">UrbanBlender</a> · <a href="https://github.com/UrbanSphereLab/UrbanSimulation">UrbanSimulation</a> · <a href="https://github.com/UrbanSphereLab/Urban-Last-Exam">Urban Last Exam</a></sub>
+</p>
